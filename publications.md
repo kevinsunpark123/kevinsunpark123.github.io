@@ -7,7 +7,7 @@ permalink: /Publications/
 ### *\#5: Moving Beyond the DRW Model: Learning Quasar Variability with Generative Models (2026, submitted to MNRAS)*
 Nadav Bojan Sellam, **Kevin Park**, Alex Bronstein, Zoltán Haiman
 <br>
-Read at: [arXiv](https://arxiv.org/abs/2611.16166)
+Read at: [arXiv](https://arxiv.org/abs/2611.15040)
 
 
 ### *\#4: A new sample of Little Red Dots at z<0.45 in DESI DR1: Broad Balmer lines, low ionization spectrum and no variability (2026, accepted in A&A)*
