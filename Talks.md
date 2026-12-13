@@ -70,7 +70,7 @@ permalink: /Talks/
 <div class="timeline">
 
   <div class="timeline-item">
-    <img src="/assets/images/sevilla.png" alt="Seville">
+    <img src="/assets/images/sevilla_cropped.png" alt="Seville">
     <div class="timeline-date">2026.10 </div>
     <div class="timeline-title">
       Young Astronomers on Active Galactic Nuclei (YAGN), University of Seville, Spain
