@@ -70,9 +70,10 @@ permalink: /Talks/
 <div class="timeline">
 
   <div class="timeline-item">
+    <img src="/assests/images/sevilla.JPG" alt="Sevilla">
     <div class="timeline-date">2026.10 </div>
     <div class="timeline-title">
-      Young Astronomers on Active Galactic Nuclei (YAGN), University of Seville, Spain (accepted)
+      Young Astronomers on Active Galactic Nuclei (YAGN), University of Seville, Spain
     </div>
       <div>
       <strong>Talk:</strong> <em>A new sample of Little Red Dots at z<0.45 in DESI DR1: Broad Balmer lines, low ionization spectrum and no variability</em>
