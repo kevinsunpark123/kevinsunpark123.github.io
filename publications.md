@@ -13,7 +13,7 @@ Read at: [arXiv](https://arxiv.org/abs/2611.15040)
 ### *\#4: A new sample of Little Red Dots at z<0.45 in DESI DR1: Broad Balmer lines, low ionization spectrum and no variability (2026, accepted in A&A)*
 **Kevin Park**, Alberto Torralba, Jorryt Matthee, Sara Mascia, Zoltán Haiman, Rohan P. Naidu, Anna de Graaff
 <br>
-Read at: [arXiv](https://arxiv.org/abs/2605.14233)
+Read at: [A&A](https://www.aanda.org/articles/aa/full_html/2026/12/aa60929-26/aa60929-26.html)
 
 ### *\#3: Exploring the faint limit of the ESA Plato space mission: A case study of extragalactic research with the self-lensing supermassive black hole binary candidate, Spikey (2026.11)*
 Nicholas Jannsen, Pablo Huijse, **Kevin Park**, Zoltan Haiman, Daniel J. D'Orazio, Conny Aerts
