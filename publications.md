@@ -10,7 +10,7 @@ Nadav Bojan Sellam, **Kevin Park**, Alex Bronstein, Zoltán Haiman
 Read at: [arXiv](https://arxiv.org/abs/2611.15040)
 
 
-### *\#4: A new sample of Little Red Dots at z<0.45 in DESI DR1: Broad Balmer lines, low ionization spectrum and no variability (2026, accepted in A&A)*
+### *\#4: A new sample of Little Red Dots at z<0.45 in DESI DR1: Broad Balmer lines, low ionization spectrum and no variability (2026.12)*
 **Kevin Park**, Alberto Torralba, Jorryt Matthee, Sara Mascia, Zoltán Haiman, Rohan P. Naidu, Anna de Graaff
 <br>
 Read at: [A&A](https://www.aanda.org/articles/aa/full_html/2026/12/aa60929-26/aa60929-26.html)
